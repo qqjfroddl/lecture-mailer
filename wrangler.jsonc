@@ -1,0 +1,10 @@
+// 클라우드플레어 Workers 설정 (2026-12-19 버셀 이전 준비). 비밀값은 여기 쓰지 않는다: npx wrangler secret put <이름>
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "lecture-mailer",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  "observability": { "enabled": true }
+}
